@@ -5,14 +5,23 @@ Someone says something hilarious in the lobby. Press one key to grab it, trim it
 
 ## Features
 🔴 **Instant grab:** press F6 to save the last 15 seconds of voice chat
+
 ⏪ **Rewind:** go back through the last 5 minutes, line by line
+
 ✂️ **Quick editor:** trim to the good bit and hear it before anyone else does
+
 🎭 **19 voice effects:** Demon, Autotune, Heli comms, Robot, Megaphone and more. Stack up to 5 and save your own mixes
+
 🎹 **Up to 216 pads:** 9 pages of 24, with hotkeys, names, colours and search
+
 🎮 **In-game overlay:** press F5 to see your pads over the game
+
 🎚️ **Full mixer:** mute, solo and master volume, with every clip matched for loudness
+
 💬 **Discord on its own track:** keep it in your clip or mute it
+
 📁 **Your own sounds:** upload MP3, WAV, M4A, WMA, FLAC or MP4, up to 60 seconds each
+
 💾 **Automatic backups:** your sounds are saved and easy to restore
 
 ## Private by design
@@ -20,7 +29,7 @@ No account, and your clips stay on your PC. It only goes online to check your ke
 
 ## Get it
 **£4 for a lifetime key.** One payment, one PC, updates included. Only 50 keys available.
-Message me to buy.
+Message me to buy, contact via discord @aviates or Telegram @MythOfLegends
 
 -# Not connected to or endorsed by Activision or any other game company.
 

@@ -1,66 +1,57 @@
-# RedDotCity
-**The voice chat soundboard for Call of Duty on Windows. Made by Aviate.**
+BoomBoxBandits
+The Call of Duty soundboard that remembers what they just said. For Windows, made by Aviate.
 
-Someone says something hilarious in the lobby. Press one key to grab it, trim it, add an effect, then play it back to them in game.
+Someone says something good in the lobby. Press one key to grab it, cut out the best bit, add an effect if you like, then play it back to them in game.
 
-## Features
-🔴 **Instant grab:** press F6 to save the last 15 seconds of voice chat
+See it on boomboxbandits.com
 
-⏪ **Rewind:** go back through the last 5 minutes, line by line
+BoomBoxBandits used to be called RedDotCity. Same app, new name. Old keys still work, and your sounds and settings carry over.
 
-✂️ **Quick editor:** trim to the good bit and hear it before anyone else does
+What it does
+Grab	Press F6 to keep the last 15 seconds of voice chat
+Rewind	Go back through the last five minutes, line by line
+Editor	Trim it, fade it, change the pitch, cut the silence, undo anything
+Effects	19 of them, including Demon, Robot, Megaphone and Heli comms. Stack up to five
+Pads	Nine pages of 24, with hotkeys, names, colours and search
+Overlay	Press F5 to see your pads on top of the game
+Mixer	Volume, mute and solo for each part, with clips matched for loudness
+Discord	Recorded on its own track, so you can leave it out of a clip
+Your own sounds	Upload MP3, WAV, M4A, WMA, FLAC or MP4, up to 60 seconds each
+Themes	Eight colours, or your own picture or video
+Game profiles	Each game keeps its own volumes, hotkeys and colour
+Backups	Saves copies of your sounds, ready to restore
+Your clips stay on your PC and there's no account. The app only goes online to check your key and name, and to get updates.
 
-🎭 **19 voice effects:** Demon, Autotune, Heli comms, Robot, Megaphone and more. Stack up to 5 and save your own mixes
+Get a key
+£4 once. One key, one PC, for life, with updates included. Only 50 will ever be made.
 
-🎹 **Up to 216 pads:** 9 pages of 24, with hotkeys, names, colours and search
+Message @MythOfLegends on Telegram to buy one.
 
-🎮 **In-game overlay:** press F5 to see your pads over the game
+Set it up
+You need Windows 10 or 11, a headset, a mic and your key.
 
-🎚️ **Full mixer:** mute, solo and master volume, with every clip matched for loudness
+Install VB-CABLE, which is free, then restart your PC.
+Download BoomBoxBandits and unzip it somewhere normal, like Documents.
+Open BoomBoxBandits.exe and enter your key. You only do this once.
+Click Get started. The guided setup tests your headphones, mic and game one at a time.
+In Call of Duty, open Settings > Audio and set the microphone to CABLE Output (VB-Audio Virtual Cable).
+Check your Windows sound output is still your headphones, because VB-CABLE can switch it.
+Main keys
+Key	What it does
+F6	Grab the last 15 seconds
+F7	Hear the clip (only you)
+F8	Play the clip in game
+F9	Stop
+F5	Show or hide the overlay
+F10	Next page
+1 to =	Play pads 1 to 12
+Alt + 1 to =	Play pads 13 to 24
+You can change any of them in the Keybinds panel.
 
-💬 **Discord on its own track:** keep it in your clip or mute it
-
-📁 **Your own sounds:** upload MP3, WAV, M4A, WMA, FLAC or MP4, up to 60 seconds each
-
-💾 **Automatic backups:** your sounds are saved and easy to restore
-
-## Private by design
-No account, and your clips stay on your PC. It only goes online to check your key and get updates.
-
-## Get it
-**£4 for a lifetime key.** One payment, one PC, updates included. Only 50 keys available.
-Message me to buy, contact via discord @aviates or Telegram @MythOfLegends
-
--# Not connected to or endorsed by Activision or any other game company.
-
-----------------------------------------------------------------------------------------------------------------------------------------------
-
-# Setup
-**You need:** a Windows PC, a headset, a mic and your RedDotCity key.
-
-**1.** Install VB-CABLE (free) from <https://vb-audio.com/Cable/>, then restart your PC.
-**2.** Download RedDotCity and unzip it somewhere normal, like Documents:
-<https://github.com/MW4Killstreaks/RedDotCity/releases/latest/download/RDC.V4.zip>
-**3.** Open **RedDotCity.exe** and enter your key. You only do this once.
-**4.** In RedDotCity, open **Setup** and choose:
-> **Headphones:** your headset
-> **Your real mic:** your microphone
-> **Send my voice + clips to:** CABLE Input
-
-**5.** In Call of Duty, go to **Settings > Audio** and set your microphone to **CABLE Output (VB-Audio Virtual Cable)**.
-**6.** Check your Windows sound output is still your headphones, as VB-CABLE can change it.
-
-## Main keys
-`F6` Grab the last 15 seconds
-`F7` Preview it (only you hear it)
-`F8` Play it in game
-`F9` Stop
-`F5` Show or hide the overlay
-`F10` Next page
-`1` to `=` Play pads 1 to 12 (hold `Alt` for 13 to 24)
-
-## Good to know
-• Keep RedDotCity open while you play, because your mic goes through it.
-• Using push to talk? Hold your talk key while a clip plays.
-• The overlay needs the game in **Fullscreen Borderless**.
-• Windows may say "unknown publisher" because the app isn't signed. Only download it from the link above.
+Good to know
+Keep BoomBoxBandits open while you play. Your mic goes through it.
+On push to talk, hold your talk key while a clip plays.
+The overlay needs the game in Fullscreen Borderless.
+Windows may say "unknown publisher" because the app isn't signed. Only download it from here or boomboxbandits.com.
+New PC? Sign in with your key on the customer page and ask to move it.
+Not connected to Activision.
